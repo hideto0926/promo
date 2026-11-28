@@ -8,10 +8,10 @@
         "en": "Atokara Travel Diary"
       },
       "video": {
-        "ja": "https://hideto0926.github.io/promo/video/atokara_ja_v1.mp4",
-        "en": "https://hideto0926.github.io/promo/video/atokara_en_v1.mp4"
+        "ja": "https://hideto0926.github.io/promo/video/atokara_v1.mp4",
+        "en": "https://hideto0926.github.io/promo/video/atokara_v1.mp4"
       },
-      "weight": 0
+      "weight": 1
     },
     {
       "appId": "6797118306",
@@ -80,10 +80,10 @@
         "en": "BeatShuffle"
       },
       "video": {
-        "ja": "https://hideto0926.github.io/promo/video/beatshuffle_ja_v1.mp4",
-        "en": "https://hideto0926.github.io/promo/video/beatshuffle_en_v1.mp4"
+        "ja": "https://hideto0926.github.io/promo/video/beatshuffle_v1.mp4",
+        "en": "https://hideto0926.github.io/promo/video/beatshuffle_v1.mp4"
       },
-      "weight": 0
+      "weight": 1
     },
     {
       "appId": "6787540013",
@@ -116,10 +116,10 @@
         "en": "LoveTypeViewer"
       },
       "video": {
-        "ja": "https://hideto0926.github.io/promo/video/lovetype_ja_v1.mp4",
-        "en": "https://hideto0926.github.io/promo/video/lovetype_en_v1.mp4"
+        "ja": "https://hideto0926.github.io/promo/video/lovetype_v1.mp4",
+        "en": "https://hideto0926.github.io/promo/video/lovetype_v1.mp4"
       },
-      "weight": 0
+      "weight": 1
     },
     {
       "appId": "6800380855",
@@ -140,10 +140,10 @@
         "en": "PairPics"
       },
       "video": {
-        "ja": "https://hideto0926.github.io/promo/video/pairpics_ja_v1.mp4",
-        "en": "https://hideto0926.github.io/promo/video/pairpics_en_v1.mp4"
+        "ja": "https://hideto0926.github.io/promo/video/pairpics_v1.mp4",
+        "en": "https://hideto0926.github.io/promo/video/pairpics_v1.mp4"
       },
-      "weight": 0
+      "weight": 1
     },
     {
       "appId": "6790100189",
