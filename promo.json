@@ -1,0 +1,221 @@
+{
+  "providerToken": "",
+  "items": [
+    {
+      "appId": "6813947299",
+      "name": {
+        "ja": "あとから旅日記",
+        "en": "Atokara Travel Diary"
+      },
+      "video": {
+        "ja": "https://hideto0926.github.io/promo/video/atokara_ja_v1.mp4",
+        "en": "https://hideto0926.github.io/promo/video/atokara_en_v1.mp4"
+      },
+      "weight": 0
+    },
+    {
+      "appId": "6797118306",
+      "name": {
+        "ja": "ふぅふぅ 息でうかせる風船ゲーム",
+        "en": "FuuFuu"
+      },
+      "video": {
+        "ja": "https://hideto0926.github.io/promo/video/fuufuu_ja_v1.mp4",
+        "en": "https://hideto0926.github.io/promo/video/fuufuu_en_v1.mp4"
+      },
+      "weight": 0
+    },
+    {
+      "appId": "6804727858",
+      "name": {
+        "ja": "ドンピタ 花火の音ズレ補正",
+        "en": "DonPita"
+      },
+      "video": {
+        "ja": "https://hideto0926.github.io/promo/video/donpita_ja_v1.mp4",
+        "en": "https://hideto0926.github.io/promo/video/donpita_en_v1.mp4"
+      },
+      "weight": 0
+    },
+    {
+      "appId": "6791305109",
+      "name": {
+        "ja": "好きぴエール",
+        "en": "Sukipi Yell"
+      },
+      "video": {
+        "ja": "https://hideto0926.github.io/promo/video/sukipi_ja_v1.mp4",
+        "en": "https://hideto0926.github.io/promo/video/sukipi_en_v1.mp4"
+      },
+      "weight": 0
+    },
+    {
+      "appId": "6784469742",
+      "name": {
+        "ja": "麻雀eye",
+        "en": "Mahjong eye"
+      },
+      "video": {
+        "ja": "https://hideto0926.github.io/promo/video/mahjongeye_ja_v1.mp4",
+        "en": "https://hideto0926.github.io/promo/video/mahjongeye_en_v1.mp4"
+      },
+      "weight": 0
+    },
+    {
+      "appId": "6782431475",
+      "name": {
+        "ja": "BarcodeClip",
+        "en": "BarcodeClip"
+      },
+      "video": {
+        "ja": "https://hideto0926.github.io/promo/video/barcodeclip_ja_v1.mp4",
+        "en": "https://hideto0926.github.io/promo/video/barcodeclip_en_v1.mp4"
+      },
+      "weight": 0
+    },
+    {
+      "appId": "6778877123",
+      "name": {
+        "ja": "BeatShuffle",
+        "en": "BeatShuffle"
+      },
+      "video": {
+        "ja": "https://hideto0926.github.io/promo/video/beatshuffle_ja_v1.mp4",
+        "en": "https://hideto0926.github.io/promo/video/beatshuffle_en_v1.mp4"
+      },
+      "weight": 0
+    },
+    {
+      "appId": "6787540013",
+      "name": {
+        "ja": "InstaFolder",
+        "en": "InstaFolder"
+      },
+      "video": {
+        "ja": "https://hideto0926.github.io/promo/video/instafolder_ja_v1.mp4",
+        "en": "https://hideto0926.github.io/promo/video/instafolder_en_v1.mp4"
+      },
+      "weight": 0
+    },
+    {
+      "appId": "6801514915",
+      "name": {
+        "ja": "KamiBattle",
+        "en": "KamiBattle"
+      },
+      "video": {
+        "ja": "https://hideto0926.github.io/promo/video/kamibattle_ja_v1.mp4",
+        "en": "https://hideto0926.github.io/promo/video/kamibattle_en_v1.mp4"
+      },
+      "weight": 0
+    },
+    {
+      "appId": "6789917188",
+      "name": {
+        "ja": "LoveTypeViewer",
+        "en": "LoveTypeViewer"
+      },
+      "video": {
+        "ja": "https://hideto0926.github.io/promo/video/lovetype_ja_v1.mp4",
+        "en": "https://hideto0926.github.io/promo/video/lovetype_en_v1.mp4"
+      },
+      "weight": 0
+    },
+    {
+      "appId": "6800380855",
+      "name": {
+        "ja": "Mercury 傾けて運ぶ水銀迷路",
+        "en": "Mercury"
+      },
+      "video": {
+        "ja": "https://hideto0926.github.io/promo/video/mercury_ja_v1.mp4",
+        "en": "https://hideto0926.github.io/promo/video/mercury_en_v1.mp4"
+      },
+      "weight": 0
+    },
+    {
+      "appId": "6814495545",
+      "name": {
+        "ja": "PairPics",
+        "en": "PairPics"
+      },
+      "video": {
+        "ja": "https://hideto0926.github.io/promo/video/pairpics_ja_v1.mp4",
+        "en": "https://hideto0926.github.io/promo/video/pairpics_en_v1.mp4"
+      },
+      "weight": 0
+    },
+    {
+      "appId": "6790100189",
+      "name": {
+        "ja": "PolaCamera",
+        "en": "PolaCamera"
+      },
+      "video": {
+        "ja": "https://hideto0926.github.io/promo/video/polacamera_ja_v1.mp4",
+        "en": "https://hideto0926.github.io/promo/video/polacamera_en_v1.mp4"
+      },
+      "weight": 0
+    },
+    {
+      "appId": "6785505204",
+      "name": {
+        "ja": "Rain Drop Cam",
+        "en": "Rain Drop Cam"
+      },
+      "video": {
+        "ja": "https://hideto0926.github.io/promo/video/raindropcam_ja_v1.mp4",
+        "en": "https://hideto0926.github.io/promo/video/raindropcam_en_v1.mp4"
+      },
+      "weight": 0
+    },
+    {
+      "appId": "6793163045",
+      "name": {
+        "ja": "ScrollAlbum",
+        "en": "ScrollAlbum"
+      },
+      "video": {
+        "ja": "https://hideto0926.github.io/promo/video/scrollalbum_ja_v1.mp4",
+        "en": "https://hideto0926.github.io/promo/video/scrollalbum_en_v1.mp4"
+      },
+      "weight": 0
+    },
+    {
+      "appId": "6800798024",
+      "name": {
+        "ja": "Shiba Tower",
+        "en": "Shiba Tower"
+      },
+      "video": {
+        "ja": "https://hideto0926.github.io/promo/video/shibatower_ja_v1.mp4",
+        "en": "https://hideto0926.github.io/promo/video/shibatower_en_v1.mp4"
+      },
+      "weight": 0
+    },
+    {
+      "appId": "6778454220",
+      "name": {
+        "ja": "SuperMosaic",
+        "en": "SuperMosaic"
+      },
+      "video": {
+        "ja": "https://hideto0926.github.io/promo/video/supermosaic_ja_v1.mp4",
+        "en": "https://hideto0926.github.io/promo/video/supermosaic_en_v1.mp4"
+      },
+      "weight": 0
+    },
+    {
+      "appId": "6780185941",
+      "name": {
+        "ja": "30minTimer",
+        "en": "30minTimer"
+      },
+      "video": {
+        "ja": "https://hideto0926.github.io/promo/video/30mintimer_v1.mp4",
+        "en": "https://hideto0926.github.io/promo/video/30mintimer_v1.mp4"
+      },
+      "weight": 1
+    }
+  ]
+}
