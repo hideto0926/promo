@@ -8,8 +8,8 @@
         "en": "Atokara Travel Diary"
       },
       "video": {
-        "ja": "https://hideto0926.github.io/promo/video/atokara_v1.mp4",
-        "en": "https://hideto0926.github.io/promo/video/atokara_v1.mp4"
+        "ja": "https://hideto0926.github.io/promo/video/atokara_v2.mp4",
+        "en": "https://hideto0926.github.io/promo/video/atokara_v2.mp4"
       },
       "weight": 1
     },
@@ -80,8 +80,8 @@
         "en": "BeatShuffle"
       },
       "video": {
-        "ja": "https://hideto0926.github.io/promo/video/beatshuffle_v1.mp4",
-        "en": "https://hideto0926.github.io/promo/video/beatshuffle_v1.mp4"
+        "ja": "https://hideto0926.github.io/promo/video/beatshuffle_v2.mp4",
+        "en": "https://hideto0926.github.io/promo/video/beatshuffle_v2.mp4"
       },
       "weight": 1
     },
@@ -116,8 +116,8 @@
         "en": "LoveTypeViewer"
       },
       "video": {
-        "ja": "https://hideto0926.github.io/promo/video/lovetype_v1.mp4",
-        "en": "https://hideto0926.github.io/promo/video/lovetype_v1.mp4"
+        "ja": "https://hideto0926.github.io/promo/video/lovetype_v2.mp4",
+        "en": "https://hideto0926.github.io/promo/video/lovetype_v2.mp4"
       },
       "weight": 1
     },
@@ -140,8 +140,8 @@
         "en": "PairPics"
       },
       "video": {
-        "ja": "https://hideto0926.github.io/promo/video/pairpics_v1.mp4",
-        "en": "https://hideto0926.github.io/promo/video/pairpics_v1.mp4"
+        "ja": "https://hideto0926.github.io/promo/video/pairpics_v2.mp4",
+        "en": "https://hideto0926.github.io/promo/video/pairpics_v2.mp4"
       },
       "weight": 1
     },
@@ -200,10 +200,10 @@
         "en": "SuperMosaic"
       },
       "video": {
-        "ja": "https://hideto0926.github.io/promo/video/supermosaic_ja_v1.mp4",
-        "en": "https://hideto0926.github.io/promo/video/supermosaic_en_v1.mp4"
+        "ja": "https://hideto0926.github.io/promo/video/supermosaic_v1.mp4",
+        "en": "https://hideto0926.github.io/promo/video/supermosaic_v1.mp4"
       },
-      "weight": 0
+      "weight": 1
     },
     {
       "appId": "6780185941",
