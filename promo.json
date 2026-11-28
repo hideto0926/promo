@@ -152,10 +152,10 @@
         "en": "PolaCamera"
       },
       "video": {
-        "ja": "https://hideto0926.github.io/promo/video/polacamera_ja_v1.mp4",
-        "en": "https://hideto0926.github.io/promo/video/polacamera_en_v1.mp4"
+        "ja": "https://hideto0926.github.io/promo/video/polacamera_v1.mp4",
+        "en": "https://hideto0926.github.io/promo/video/polacamera_v1.mp4"
       },
-      "weight": 0
+      "weight": 1
     },
     {
       "appId": "6785505204",
