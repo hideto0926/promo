@@ -216,6 +216,18 @@
         "en": "https://hideto0926.github.io/promo/video/30mintimer_v4.mp4"
       },
       "weight": 1
+    },
+    {
+      "appId": "6788888177",
+      "name": {
+        "ja": "Magic Album",
+        "en": "Magic Album"
+      },
+      "video": {
+        "ja": "https://hideto0926.github.io/promo/video/magicalbum_v1.mp4",
+        "en": "https://hideto0926.github.io/promo/video/magicalbum_v1.mp4"
+      },
+      "weight": 1
     }
   ]
 }
