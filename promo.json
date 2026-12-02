@@ -252,6 +252,18 @@
         "en": "https://hideto0926.github.io/promo/video/aidarts_v2.mp4"
       },
       "weight": 1
+    },
+    {
+      "appId": "6818210018",
+      "name": {
+        "ja": "Darkroom Lab",
+        "en": "Darkroom Lab"
+      },
+      "video": {
+        "ja": "https://hideto0926.github.io/promo/video/darkroomlab_v1.mp4",
+        "en": "https://hideto0926.github.io/promo/video/darkroomlab_v1.mp4"
+      },
+      "weight": 1
     }
   ]
 }
