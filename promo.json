@@ -264,6 +264,22 @@
         "en": "https://hideto0926.github.io/promo/video/darkroomlab_v1.mp4"
       },
       "weight": 1
+    },
+    {
+      "appId": "6841201409",
+      "name": {
+        "ja": "iMoneyFlow 2タッチ家計簿",
+        "en": "iMoneyFlow"
+      },
+      "video": {
+        "ja": "https://hideto0926.github.io/promo/video/imoneyflow_ja_v1.mp4",
+        "en": "https://hideto0926.github.io/promo/video/imoneyflow_en_v1.mp4"
+      },
+      "weight": 1,
+      "excludeFrom": [
+        "",
+        "6841201409"
+      ]
     }
   ]
 }
