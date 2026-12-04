@@ -280,6 +280,18 @@
         "",
         "6841201409"
       ]
+    },
+    {
+      "appId": "6816153361",
+      "name": {
+        "ja": "GeoInfoView",
+        "en": "GeoInfoView"
+      },
+      "video": {
+        "ja": "https://hideto0926.github.io/promo/video/geoinfoview_v1.mp4",
+        "en": "https://hideto0926.github.io/promo/video/geoinfoview_v1.mp4"
+      },
+      "weight": 1
     }
   ]
 }
