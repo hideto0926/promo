@@ -288,8 +288,32 @@
         "en": "GeoInfoView"
       },
       "video": {
-        "ja": "https://hideto0926.github.io/promo/video/geoinfoview_v1.mp4",
-        "en": "https://hideto0926.github.io/promo/video/geoinfoview_v1.mp4"
+        "ja": "https://hideto0926.github.io/promo/video/geoinfoview_v2.mp4",
+        "en": "https://hideto0926.github.io/promo/video/geoinfoview_v2.mp4"
+      },
+      "weight": 1
+    },
+    {
+      "appId": "6835498181",
+      "name": {
+        "ja": "双璧 - 壁紙切り取りガイド",
+        "en": "Soheki - Duo Wallpaper Guide"
+      },
+      "video": {
+        "ja": "https://hideto0926.github.io/promo/video/duowall_v1.mp4",
+        "en": "https://hideto0926.github.io/promo/video/duowall_v1.mp4"
+      },
+      "weight": 1
+    },
+    {
+      "appId": "6836591408",
+      "name": {
+        "ja": "GPS高度補正",
+        "en": "GPS Altitude Fix"
+      },
+      "video": {
+        "ja": "https://hideto0926.github.io/promo/video/gpsaltitude_v1.mp4",
+        "en": "https://hideto0926.github.io/promo/video/gpsaltitude_v1.mp4"
       },
       "weight": 1
     }
