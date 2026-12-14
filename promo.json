@@ -316,6 +316,18 @@
         "en": "https://hideto0926.github.io/promo/video/gpsaltitude_v1.mp4"
       },
       "weight": 1
+    },
+    {
+      "appId": "6843811595",
+      "name": {
+        "ja": "FaceMission",
+        "en": "FaceMission"
+      },
+      "video": {
+        "ja": "https://hideto0926.github.io/promo/video/facemission_v1.mp4",
+        "en": "https://hideto0926.github.io/promo/video/facemission_v1.mp4"
+      },
+      "weight": 1
     }
   ]
 }
