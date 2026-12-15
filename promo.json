@@ -328,6 +328,18 @@
         "en": "https://hideto0926.github.io/promo/video/facemission_v1.mp4"
       },
       "weight": 1
+    },
+    {
+      "appId": "6846636439",
+      "name": {
+        "ja": "背景ズーム",
+        "en": "BackZoom"
+      },
+      "video": {
+        "ja": "https://hideto0926.github.io/promo/video/backzoom_v1.mp4",
+        "en": "https://hideto0926.github.io/promo/video/backzoom_v1.mp4"
+      },
+      "weight": 1
     }
   ]
 }
