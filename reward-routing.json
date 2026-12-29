@@ -30,6 +30,21 @@
         "ironsource": "",
         "levelplay": "vwdjnkxjouawxstt"
       }
+    },
+    "com.hide.30minTimer": {
+      "enabled": true,
+      "order": [
+        "levelplay",
+        "house"
+      ],
+      "admobUnit": "",
+      "levelPlayAppKey": "2b259088d",
+      "units": {
+        "unity": "",
+        "applovin": "",
+        "ironsource": "",
+        "levelplay": "bb9u3a8cwfrylvcb"
+      }
     }
   }
 }
