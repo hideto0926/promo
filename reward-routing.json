@@ -15,6 +15,21 @@
         "ironsource": "",
         "levelplay": "h2qsky31flygeshk"
       }
+    },
+    "com.hide.www.rekishi": {
+      "enabled": true,
+      "order": [
+        "levelplay",
+        "house"
+      ],
+      "admobUnit": "",
+      "levelPlayAppKey": "2b2445bad",
+      "units": {
+        "unity": "",
+        "applovin": "",
+        "ironsource": "",
+        "levelplay": "vwdjnkxjouawxstt"
+      }
     }
   }
 }
