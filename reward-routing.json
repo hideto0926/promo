@@ -3,14 +3,18 @@
   "apps": {
     "com.hide.www.av1": {
       "enabled": true,
-      "order": ["admob", "house"],
+      "order": [
+        "admob",
+        "levelplay",
+        "house"
+      ],
       "admobUnit": "",
-      "levelPlayAppKey": "",
+      "levelPlayAppKey": "2b23c7e15",
       "units": {
         "unity": "",
         "applovin": "",
         "ironsource": "",
-        "levelplay": ""
+        "levelplay": "h2qsky31flygeshk"
       }
     }
   }
