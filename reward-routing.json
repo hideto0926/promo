@@ -4,7 +4,6 @@
     "com.hide.www.av1": {
       "enabled": true,
       "order": [
-        "admob",
         "levelplay",
         "house"
       ],
