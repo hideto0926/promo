@@ -60,6 +60,21 @@
         "ironsource": "",
         "levelplay": "55aig7tia2n2maly"
       }
+    },
+    "com.hide.www.parePics": {
+      "enabled": true,
+      "order": [
+        "levelplay",
+        "house"
+      ],
+      "admobUnit": "",
+      "levelPlayAppKey": "2b28142a5",
+      "units": {
+        "unity": "",
+        "applovin": "",
+        "ironsource": "",
+        "levelplay": "4e0qmy9t7z89t1on"
+      }
     }
   }
 }
