@@ -75,6 +75,36 @@
         "ironsource": "",
         "levelplay": "35kym5mk5tnn4qmq"
       }
+    },
+    "com.hide.app.www.superMosaic": {
+      "enabled": true,
+      "order": [
+        "levelplay",
+        "house"
+      ],
+      "admobUnit": "",
+      "levelPlayAppKey": "2b28514ad",
+      "units": {
+        "unity": "",
+        "applovin": "",
+        "ironsource": "",
+        "levelplay": "9htbbzin6kta28g7"
+      }
+    },
+    "com.hide.www.imoneyflow": {
+      "enabled": true,
+      "order": [
+        "levelplay",
+        "house"
+      ],
+      "admobUnit": "",
+      "levelPlayAppKey": "2b2866ddd",
+      "units": {
+        "unity": "",
+        "applovin": "",
+        "ironsource": "",
+        "levelplay": "3zspzg2nf5eratjf"
+      }
     }
   }
 }

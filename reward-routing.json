@@ -75,6 +75,66 @@
         "ironsource": "",
         "levelplay": "4e0qmy9t7z89t1on"
       }
+    },
+    "com.hide.app.www.superMosaic": {
+      "enabled": true,
+      "order": [
+        "levelplay",
+        "house"
+      ],
+      "admobUnit": "",
+      "levelPlayAppKey": "2b28514ad",
+      "units": {
+        "unity": "",
+        "applovin": "",
+        "ironsource": "",
+        "levelplay": "t1tmdmc5j0oo0d1d"
+      }
+    },
+    "com.hide.www.zoomeffect": {
+      "enabled": true,
+      "order": [
+        "levelplay",
+        "house"
+      ],
+      "admobUnit": "",
+      "levelPlayAppKey": "2b2854e35",
+      "units": {
+        "unity": "",
+        "applovin": "",
+        "ironsource": "",
+        "levelplay": "ngn6prfqc8omkbf8"
+      }
+    },
+    "com.hide.app.www.genzo": {
+      "enabled": true,
+      "order": [
+        "levelplay",
+        "house"
+      ],
+      "admobUnit": "",
+      "levelPlayAppKey": "2b2863455",
+      "units": {
+        "unity": "",
+        "applovin": "",
+        "ironsource": "",
+        "levelplay": "6738qlv76knc3a29"
+      }
+    },
+    "com.hide.www.imoneyflow": {
+      "enabled": true,
+      "order": [
+        "levelplay",
+        "house"
+      ],
+      "admobUnit": "",
+      "levelPlayAppKey": "2b2866ddd",
+      "units": {
+        "unity": "",
+        "applovin": "",
+        "ironsource": "",
+        "levelplay": "j1p3k80gdd45i13u"
+      }
     }
   }
 }
