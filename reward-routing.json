@@ -45,6 +45,21 @@
         "ironsource": "",
         "levelplay": "bb9u3a8cwfrylvcb"
       }
+    },
+    "com.hide.www.LoveTypeViewer.app": {
+      "enabled": true,
+      "order": [
+        "levelplay",
+        "house"
+      ],
+      "admobUnit": "",
+      "levelPlayAppKey": "2b27daa25",
+      "units": {
+        "unity": "",
+        "applovin": "",
+        "ironsource": "",
+        "levelplay": "55aig7tia2n2maly"
+      }
     }
   }
 }
