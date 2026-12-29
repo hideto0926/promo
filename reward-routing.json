@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "apps": {
+    "com.hide.www.av1": {
+      "enabled": true,
+      "order": ["admob", "house"],
+      "admobUnit": "",
+      "levelPlayAppKey": "",
+      "units": {
+        "unity": "",
+        "applovin": "",
+        "ironsource": "",
+        "levelplay": ""
+      }
+    }
+  }
+}
