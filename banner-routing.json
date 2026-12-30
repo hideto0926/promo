@@ -120,6 +120,21 @@
         "ironsource": "",
         "levelplay": "vh620hoxu95osimp"
       }
+    },
+    "com.hide.barcodepocket": {
+      "enabled": true,
+      "order": [
+        "levelplay",
+        "house"
+      ],
+      "admobUnit": "",
+      "levelPlayAppKey": "2b33378ed",
+      "units": {
+        "unity": "",
+        "applovin": "",
+        "ironsource": "",
+        "levelplay": "c9k13v132sjsiuz7"
+      }
     }
   }
 }
