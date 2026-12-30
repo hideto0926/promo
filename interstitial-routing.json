@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "apps": {
+    "com.hide.www.tsumuPix": {
+      "enabled": true,
+      "order": [
+        "levelplay",
+        "house"
+      ],
+      "admobUnit": "",
+      "levelPlayAppKey": "2b2cde4cd",
+      "units": {
+        "unity": "",
+        "applovin": "",
+        "ironsource": "",
+        "levelplay": "6ng91aj7rkv4clju"
+      }
+    },
+    "com.hide.www.polaCam.app": {
+      "enabled": true,
+      "order": [
+        "levelplay",
+        "house"
+      ],
+      "admobUnit": "",
+      "levelPlayAppKey": "2b2ce57dd",
+      "units": {
+        "unity": "",
+        "applovin": "",
+        "ironsource": "",
+        "levelplay": "jcxrz6te8m59yf8d"
+      }
+    }
+  }
+}
