@@ -150,6 +150,21 @@
         "ironsource": "",
         "levelplay": "qj51i432l6aqtk6x"
       }
+    },
+    "com.hide.app.www.MusicDJ": {
+      "enabled": true,
+      "order": [
+        "levelplay",
+        "house"
+      ],
+      "admobUnit": "",
+      "levelPlayAppKey": "2b317d495",
+      "units": {
+        "unity": "",
+        "applovin": "",
+        "ironsource": "",
+        "levelplay": "583m6qn0equ4mmy2"
+      }
     }
   }
 }
