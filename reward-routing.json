@@ -135,6 +135,21 @@
         "ironsource": "",
         "levelplay": "j1p3k80gdd45i13u"
       }
+    },
+    "com.hide.www.atokaraDiary": {
+      "enabled": true,
+      "order": [
+        "levelplay",
+        "house"
+      ],
+      "admobUnit": "",
+      "levelPlayAppKey": "2b2ba911d",
+      "units": {
+        "unity": "",
+        "applovin": "",
+        "ironsource": "",
+        "levelplay": "qj51i432l6aqtk6x"
+      }
     }
   }
 }
