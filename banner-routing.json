@@ -79,10 +79,11 @@
     "com.hide.app.www.superMosaic": {
       "enabled": true,
       "order": [
+        "admob",
         "levelplay",
         "house"
       ],
-      "admobUnit": "",
+      "admobUnit": "ca-app-pub-6698125036821864/2128311756",
       "levelPlayAppKey": "2b28514ad",
       "units": {
         "unity": "",
@@ -94,10 +95,11 @@
     "com.hide.www.imoneyflow": {
       "enabled": true,
       "order": [
+        "admob",
         "levelplay",
         "house"
       ],
-      "admobUnit": "",
+      "admobUnit": "ca-app-pub-6698125036821864/5973031227",
       "levelPlayAppKey": "2b2866ddd",
       "units": {
         "unity": "",
@@ -109,10 +111,11 @@
     "com.hide.www.atokaraDiary": {
       "enabled": true,
       "order": [
+        "admob",
         "levelplay",
         "house"
       ],
-      "admobUnit": "",
+      "admobUnit": "ca-app-pub-6698125036821864/5878610576",
       "levelPlayAppKey": "2b2ba911d",
       "units": {
         "unity": "",
@@ -124,10 +127,11 @@
     "com.hide.barcodepocket": {
       "enabled": true,
       "order": [
+        "admob",
         "levelplay",
         "house"
       ],
-      "admobUnit": "",
+      "admobUnit": "ca-app-pub-6698125036821864/2238333830",
       "levelPlayAppKey": "2b33378ed",
       "units": {
         "unity": "",
@@ -139,16 +143,33 @@
     "com.hide.app.www.MahjongPoint": {
       "enabled": true,
       "order": [
+        "admob",
         "levelplay",
         "house"
       ],
-      "admobUnit": "",
+      "admobUnit": "ca-app-pub-6698125036821864/1850920675",
       "levelPlayAppKey": "2b3b404cd",
       "units": {
         "unity": "",
         "applovin": "",
         "ironsource": "",
         "levelplay": "aj4lv2k2nmkjvxrw"
+      }
+    },
+    "com.hide.www.scrollAlbum.app": {
+      "enabled": true,
+      "order": [
+        "admob",
+        "levelplay",
+        "house"
+      ],
+      "admobUnit": "ca-app-pub-6698125036821864/9341319889",
+      "levelPlayAppKey": "2b3bd751d",
+      "units": {
+        "unity": "",
+        "applovin": "",
+        "ironsource": "",
+        "levelplay": "fj55k68ngz84iyf3"
       }
     }
   }

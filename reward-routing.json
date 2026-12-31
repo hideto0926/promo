@@ -4,10 +4,11 @@
     "com.hide.www.av1": {
       "enabled": true,
       "order": [
+        "admob",
         "levelplay",
         "house"
       ],
-      "admobUnit": "",
+      "admobUnit": "ca-app-pub-6698125036821864/9361850545",
       "levelPlayAppKey": "2b23c7e15",
       "units": {
         "unity": "",
@@ -34,10 +35,11 @@
     "com.hide.30minTimer": {
       "enabled": true,
       "order": [
+        "admob",
         "levelplay",
         "house"
       ],
-      "admobUnit": "",
+      "admobUnit": "ca-app-pub-6698125036821864/9102345804",
       "levelPlayAppKey": "2b259088d",
       "units": {
         "unity": "",
@@ -79,10 +81,11 @@
     "com.hide.app.www.superMosaic": {
       "enabled": true,
       "order": [
+        "admob",
         "levelplay",
         "house"
       ],
-      "admobUnit": "",
+      "admobUnit": "ca-app-pub-6698125036821864/3895933422",
       "levelPlayAppKey": "2b28514ad",
       "units": {
         "unity": "",
@@ -94,10 +97,11 @@
     "com.hide.www.zoomeffect": {
       "enabled": true,
       "order": [
+        "admob",
         "levelplay",
         "house"
       ],
-      "admobUnit": "",
+      "admobUnit": "ca-app-pub-6698125036821864/2248352712",
       "levelPlayAppKey": "2b2854e35",
       "units": {
         "unity": "",
@@ -109,10 +113,11 @@
     "com.hide.app.www.genzo": {
       "enabled": true,
       "order": [
+        "admob",
         "levelplay",
         "house"
       ],
-      "admobUnit": "",
+      "admobUnit": "ca-app-pub-6698125036821864/7611053127",
       "levelPlayAppKey": "2b2863455",
       "units": {
         "unity": "",
@@ -124,10 +129,11 @@
     "com.hide.www.imoneyflow": {
       "enabled": true,
       "order": [
+        "admob",
         "levelplay",
         "house"
       ],
-      "admobUnit": "",
+      "admobUnit": "ca-app-pub-6698125036821864/2159190552",
       "levelPlayAppKey": "2b2866ddd",
       "units": {
         "unity": "",
@@ -139,10 +145,11 @@
     "com.hide.www.atokaraDiary": {
       "enabled": true,
       "order": [
+        "admob",
         "levelplay",
         "house"
       ],
-      "admobUnit": "",
+      "admobUnit": "ca-app-pub-6698125036821864/3805312708",
       "levelPlayAppKey": "2b2ba911d",
       "units": {
         "unity": "",
@@ -154,10 +161,11 @@
     "com.hide.app.www.MusicDJ": {
       "enabled": true,
       "order": [
+        "admob",
         "levelplay",
         "house"
       ],
-      "admobUnit": "",
+      "admobUnit": "ca-app-pub-6698125036821864/1447364487",
       "levelPlayAppKey": "2b317d495",
       "units": {
         "unity": "",
@@ -169,10 +177,11 @@
     "com.hide.www.spy3d": {
       "enabled": true,
       "order": [
+        "admob",
         "levelplay",
         "house"
       ],
-      "admobUnit": "",
+      "admobUnit": "ca-app-pub-6698125036821864/9663690765",
       "levelPlayAppKey": "2b382cd75",
       "units": {
         "unity": "",
@@ -184,16 +193,33 @@
     "com.hide.app.www.MahjongPoint": {
       "enabled": true,
       "order": [
+        "admob",
         "levelplay",
         "house"
       ],
-      "admobUnit": "",
+      "admobUnit": "ca-app-pub-6698125036821864/3815950484",
       "levelPlayAppKey": "2b3b404cd",
       "units": {
         "unity": "",
         "applovin": "",
         "ironsource": "",
         "levelplay": "agiyai8c315yrj1g"
+      }
+    },
+    "com.hide.www.scrollAlbum.app": {
+      "enabled": true,
+      "order": [
+        "admob",
+        "levelplay",
+        "house"
+      ],
+      "admobUnit": "ca-app-pub-6698125036821864/5733438283",
+      "levelPlayAppKey": "2b3bd751d",
+      "units": {
+        "unity": "",
+        "applovin": "",
+        "ironsource": "",
+        "levelplay": "cktymz14ikf2ls5h"
       }
     }
   }

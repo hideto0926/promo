@@ -4,10 +4,11 @@
     "com.hide.www.tsumuPix": {
       "enabled": true,
       "order": [
+        "admob",
         "levelplay",
         "house"
       ],
-      "admobUnit": "",
+      "admobUnit": "ca-app-pub-6698125036821864/1737303201",
       "levelPlayAppKey": "2b2cde4cd",
       "units": {
         "unity": "",
@@ -19,10 +20,11 @@
     "com.hide.www.polaCam.app": {
       "enabled": true,
       "order": [
+        "admob",
         "levelplay",
         "house"
       ],
-      "admobUnit": "",
+      "admobUnit": "ca-app-pub-6698125036821864/7410855181",
       "levelPlayAppKey": "2b2ce57dd",
       "units": {
         "unity": "",
