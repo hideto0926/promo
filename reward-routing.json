@@ -180,6 +180,21 @@
         "ironsource": "",
         "levelplay": "myc0qzgxtln2vdqa"
       }
+    },
+    "com.hide.app.www.MahjongPoint": {
+      "enabled": true,
+      "order": [
+        "levelplay",
+        "house"
+      ],
+      "admobUnit": "",
+      "levelPlayAppKey": "2b3b404cd",
+      "units": {
+        "unity": "",
+        "applovin": "",
+        "ironsource": "",
+        "levelplay": "agiyai8c315yrj1g"
+      }
     }
   }
 }
