@@ -165,6 +165,21 @@
         "ironsource": "",
         "levelplay": "583m6qn0equ4mmy2"
       }
+    },
+    "com.hide.www.spy3d": {
+      "enabled": true,
+      "order": [
+        "levelplay",
+        "house"
+      ],
+      "admobUnit": "",
+      "levelPlayAppKey": "2b382cd75",
+      "units": {
+        "unity": "",
+        "applovin": "",
+        "ironsource": "",
+        "levelplay": "myc0qzgxtln2vdqa"
+      }
     }
   }
 }
