@@ -171,6 +171,22 @@
         "ironsource": "",
         "levelplay": "fj55k68ngz84iyf3"
       }
+    },
+    "com.hide.www.magicAlbum.app": {
+      "enabled": true,
+      "order": [
+        "admob",
+        "levelplay",
+        "house"
+      ],
+      "admobUnit": "ca-app-pub-6698125036821864/2066115466",
+      "levelPlayAppKey": "2b427faed",
+      "units": {
+        "unity": "",
+        "applovin": "",
+        "ironsource": "",
+        "levelplay": "lc4qry1h1bkqt7ff"
+      }
     }
   }
 }
